@@ -1,0 +1,436 @@
+[
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.5.1",
+    "control_title": "Politiques de sécurité de l'information",
+    "domain": "Gouvernance et Organisation",
+    "requirement": "Une politique de sécurité de l'information et des politiques thématiques doivent être définies, approuvées par la direction, publiées, communiquées au personnel et aux parties intéressées pertinentes, et revues à intervalles planifiés ou lors de changements majeurs.",
+    "audit_criteria": [
+      "Existence d'une approbation formelle par la Direction Générale avec date et version",
+      "Définition d'une fréquence de révision annuelle ou suite à changement majeur",
+      "Désignation claire des rôles et responsabilités (RSSI, propriétaires d'actifs)"
+    ],
+    "default_severity": "MOYEN",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.5.1"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.5.15",
+    "control_title": "Contrôle d'accès",
+    "domain": "Gestion des Identités et des Accès",
+    "requirement": "Des règles de contrôle d'accès physique et logique aux informations et aux actifs associés doivent être établies et mises en œuvre sur la base des besoins métier et des principes du moindre privilège et du besoin d'en connaître.",
+    "audit_criteria": [
+      "Application du principe du moindre privilège et de séparation des tâches",
+      "Processus formel de provisionnement, revue périodique et révocation des droits",
+      "Interdiction des comptes génériques ou partagés non tracés"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.5.15"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.5.17",
+    "control_title": "Informations d'authentification",
+    "domain": "Gestion des Identités et des Accès",
+    "requirement": "L'attribution et la gestion des informations d'authentification doivent être contrôlées par un processus de gestion incluant des exigences de robustesse des mots de passe, le stockage sécurisé (hachage lent et salé type Argon2id/bcrypt) et l'interdiction de transmission en clair.",
+    "audit_criteria": [
+      "Longueur minimale et complexité robustes (ex: 12+ caractères ou phrases de passe)",
+      "Stockage sécurisé des mots de passe avec Argon2id, scrypt ou bcrypt (interdiction absolue de MD5, SHA-1 ou texte en clair)",
+      "Changement obligatoire des mots de passe par défaut et interdiction de partage"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.5.17"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.5.24",
+    "control_title": "Planification et préparation de la gestion des incidents de sécurité",
+    "domain": "Gestion des Incidents",
+    "requirement": "L'organisation doit planifier et préparer la gestion des incidents de sécurité de l'information en définissant, établissant et communiquant les processus, rôles, responsabilités, délais d'escalade et procédures de notification interne et réglementaire.",
+    "audit_criteria": [
+      "Procédure documentée de détection, triage, confinement, éradication et retour d'expérience",
+      "Définition d'une cellule de crise, des contacts d'urgence et des délais d'escalade",
+      "Procédure de notification des violations aux autorités compétentes et parties prenantes"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.5.24"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.5.30",
+    "control_title": "Préparation des TIC pour la continuité d'activité",
+    "domain": "Continuité d'Activité",
+    "requirement": "La préparation des systèmes d'information pour la continuité d'activité doit être planifiée, mise en œuvre, maintenue et testée sur la base des objectifs de continuité (RTO et RPO définis).",
+    "audit_criteria": [
+      "Existence d'un Plan de Continuité d'Activité (PCA) et d'un Plan de Reprise d'Activité (PRA)",
+      "Définition explicite des objectifs RTO (temps de reprise) et RPO (perte de données tolérable)",
+      "Tests périodiques annuels documentés des scénarios de reprise"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.5.30"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.5.34",
+    "control_title": "Protection de la vie privée et des données à caractère personnel",
+    "domain": "Conformité et Vie Privée",
+    "requirement": "L'organisation doit identifier et respecter les exigences légales, réglementaires et contractuelles relatives à la protection de la vie privée et des données à caractère personnel, y compris les durées de conservation limitées et le rôle du DPO.",
+    "audit_criteria": [
+      "Existence d'une politique de conservation et de purge des données personnelles",
+      "Conformité aux réglementations internationales applicables (RGPD, principes internationaux de protection des données)",
+      "Respect de la minimisation des données et des droits des personnes concernées"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.5.34"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.6.3",
+    "control_title": "Sensibilisation, éducation et formation à la sécurité de l'information",
+    "domain": "Mesures liées aux Personnes",
+    "requirement": "Le personnel de l'organisation et les parties intéressées pertinentes doivent recevoir une sensibilisation, une éducation et une formation appropriées à la sécurité de l'information ainsi que des mises à jour régulières des politiques (phishing, ingénierie sociale, hygiène numérique).",
+    "audit_criteria": [
+      "Programme de sensibilisation obligatoire à l'intégration et renouvelé annuellement",
+      "Campagnes pratiques contre le phishing et l'ingénierie sociale",
+      "Traçabilité de la participation et formations spécialisées pour les équipes IT"
+    ],
+    "default_severity": "MOYEN",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.6.3"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.8.5",
+    "control_title": "Authentification sécurisée",
+    "domain": "Mesures Technologiques",
+    "requirement": "Des technologies et procédures d'authentification sécurisées doivent être mises en œuvre en fonction des restrictions d'accès aux informations, notamment l'authentification multifacteur (MFA) obligatoire pour les accès distants, les accès privilégiés/administrateurs et les applications critiques.",
+    "audit_criteria": [
+      "Déploiement obligatoire de la MFA (authentification multifacteur) pour VPN, cloud, messagerie et comptes à privilèges",
+      "Verrouillage de compte après échecs répétés et expiration des sessions inactives",
+      "Protection contre les attaques par force brute et credential stuffing"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.8.5"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.8.7",
+    "control_title": "Protection contre les logiciels malveillants",
+    "domain": "Mesures Technologiques",
+    "requirement": "Une protection contre les logiciels malveillants (antivirus, EDR, filtrage web et messagerie) doit être mise en œuvre, maintenue à jour et appuyée par une sensibilisation appropriée des utilisateurs.",
+    "audit_criteria": [
+      "Déploiement d'une solution EDR/antivirus centralisée et à jour sur tous les postes et serveurs",
+      "Filtrage des pièces jointes malveillantes et des flux web",
+      "Contrôle de l'usage des supports amovibles (clés USB) et restriction des installations logicielles"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.8.7"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.8.8",
+    "control_title": "Gestion des vulnérabilités techniques",
+    "domain": "Mesures Technologiques",
+    "requirement": "Des informations sur les vulnérabilités techniques des systèmes d'information en service doivent être obtenues en temps utile, l'exposition de l'organisation évaluée et des mesures correctives (patching selon SLA, scans, audits) prises.",
+    "audit_criteria": [
+      "Processus de veille sécurité (CVE/CERT) et politique de gestion des correctifs avec délais (SLA)",
+      "Scans de vulnérabilités réguliers et tests d'intrusion périodiques",
+      "Traitement prioritaire des vulnérabilités critiques exposées sur Internet"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.8.8"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.8.13",
+    "control_title": "Sauvegarde des informations",
+    "domain": "Mesures Technologiques",
+    "requirement": "Des copies de sauvegarde des informations, logiciels et systèmes doivent être maintenues, protégées (chiffrement, stockage hors site / immuable type règle 3-2-1) et testées régulièrement conformément à la politique de sauvegarde.",
+    "audit_criteria": [
+      "Stratégie de sauvegarde définie (règle 3-2-1, copie hors site ou immuable contre les ransomwares)",
+      "Chiffrement des sauvegardes et protection physique/logique",
+      "Tests de restauration périodiques documentés"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.8.13"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.8.15",
+    "control_title": "Journalisation (Logging et supervision)",
+    "domain": "Mesures Technologiques",
+    "requirement": "Des journaux enregistrant les activités, exceptions, défauts et autres événements pertinents de sécurité doivent être produits, stockés de manière sécurisée et intègre, protégés contre l'altération et analysés (SIEM/SOC).",
+    "audit_criteria": [
+      "Journalisation des authentifications, accès administrateurs et événements critiques",
+      "Protection de l'intégrité des journaux, synchronisation horaire (NTP) et durée de rétention définie",
+      "Revue régulière ou corrélation automatisée des alertes de sécurité"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.8.15"
+  },
+  {
+    "standard": "ISO_27001",
+    "control_id": "ISO A.8.24",
+    "control_title": "Utilisation de la cryptographie",
+    "domain": "Cryptographie",
+    "requirement": "Des règles pour l'utilisation efficace de la cryptographie, incluant la gestion du cycle de vie des clés cryptographiques, le chiffrement des données au repos (AES-256) et en transit (TLS 1.2/1.3) et l'interdiction des algorithmes obsolètes (MD5, SHA-1, DES, RC4), doivent être définies et mises en œuvre.",
+    "audit_criteria": [
+      "Usage exclusif d'algorithmes conformes à l'état de l'art (AES-256, RSA-3072+/ECDSA, TLS 1.2/1.3, SHA-256+, Argon2/bcrypt)",
+      "Interdiction explicite des algorithmes cassés ou faibles (MD5, SHA-1, DES, TLS 1.0/1.1)",
+      "Politique de gestion des clés (génération, stockage HSM/KMS, rotation, révocation)"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "ISO/IEC 27001:2022 Annexe A - A.8.24"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 5",
+    "control_title": "Principes relatifs au traitement des données (dont limitation de la conservation)",
+    "domain": "Principes Fondamentaux",
+    "requirement": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente, collectées pour des finalités déterminées, adéquates, pertinentes et limitées au nécessaire (minimisation), exactes, et conservées pendant une durée n'excédant pas celle nécessaire au regard des finalités (limitation de la conservation).",
+    "audit_criteria": [
+      "Définition explicite de durées de conservation proportionnées et justifiées par finalité (pas de conservation excessive comme 10 ou 20 ans sans base légale)",
+      "Mécanismes d'archivage intermédiaire, d'anonymisation ou de purge automatique à l'échéance",
+      "Respect des principes de minimisation et de limitation des finalités"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "Règlement (UE) 2016/679 - Article 5"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 6",
+    "control_title": "Licéité du traitement (Base légale)",
+    "domain": "Principes Fondamentaux",
+    "requirement": "Tout traitement de données à caractère personnel n'est licite que s'il repose sur au moins une des six bases légales prévues : consentement libre et éclairé, exécution d'un contrat, obligation légale, sauvegarde des intérêts vitaux, mission d'intérêt public ou intérêt légitime documenté.",
+    "audit_criteria": [
+      "Identification claire de la base légale pour chaque catégorie de traitement",
+      "Preuve et gestion du retrait du consentement lorsque le consentement est la base légale",
+      "Justification écrite lorsqu'un traitement repose sur l'intérêt légitime"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "Règlement (UE) 2016/679 - Article 6"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 13/14",
+    "control_title": "Information transparente des personnes concernées",
+    "domain": "Transparence et Droits",
+    "requirement": "Le responsable du traitement doit fournir aux personnes concernées, au moment de la collecte, des informations claires et compréhensibles : identité du responsable, coordonnées du DPO, finalités, base légale, destinataires, transferts hors UE, durée de conservation et ensemble des droits.",
+    "audit_criteria": [
+      "Mentions d'information complètes et accessibles dans la politique de confidentialité",
+      "Communication des coordonnées du DPO ou point de contact confidentialité",
+      "Information sur le droit d'introduire une réclamation auprès de l'autorité de contrôle"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "Règlement (UE) 2016/679 - Articles 13 et 14"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 15/16",
+    "control_title": "Droits d'accès et de rectification",
+    "domain": "Transparence et Droits",
+    "requirement": "Les personnes concernées ont le droit d'obtenir la confirmation que leurs données sont traitées, d'y accéder et d'obtenir la rectification des données inexactes dans les meilleurs délais (maximum 1 mois).",
+    "audit_criteria": [
+      "Procédure formalisée de réception, vérification d'identité et traitement des demandes d'exercice des droits",
+      "Engagement de réponse dans le délai légal d'un mois",
+      "Canal dédié communiqué aux personnes concernées"
+    ],
+    "default_severity": "MOYEN",
+    "reference_article": "Règlement (UE) 2016/679 - Articles 15 et 16"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 17",
+    "control_title": "Droit à l'effacement (Droit à l'oubli)",
+    "domain": "Transparence et Droits",
+    "requirement": "La personne concernée a le droit d'obtenir l'effacement de ses données personnelles dans les meilleurs délais lorsque celles-ci ne sont plus nécessaires, que le consentement est retiré ou que le traitement est illicite.",
+    "audit_criteria": [
+      "Reconnaissance explicite du droit à l'effacement et de ses modalités d'exercice",
+      "Capacité technique de suppression effective y compris dans les sauvegardes ou chez les sous-traitants",
+      "Gestion documentée des exceptions légales à la suppression"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "Règlement (UE) 2016/679 - Article 17"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 25",
+    "control_title": "Protection des données dès la conception et par défaut (Privacy by Design)",
+    "domain": "Gouvernance et Accountability",
+    "requirement": "Le responsable du traitement met en œuvre, dès la conception des systèmes et par défaut, des mesures techniques et organisationnelles appropriées (pseudonymisation, minimisation, restrictions d'accès par défaut) pour garantir la protection des données.",
+    "audit_criteria": [
+      "Intégration des exigences de sécurité et vie privée dès la conception des projets (Privacy by Design)",
+      "Paramétrage par défaut limitant la collecte, l'accès et l'exposition des données",
+      "Recours à la pseudonymisation et au cloisonnement des environnements"
+    ],
+    "default_severity": "MOYEN",
+    "reference_article": "Règlement (UE) 2016/679 - Article 25"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 28",
+    "control_title": "Encadrement des sous-traitants (DPA)",
+    "domain": "Gouvernance et Sous-traitance",
+    "requirement": "Le responsable du traitement ne doit faire appel qu'à des sous-traitants présentant des garanties suffisantes. Tout traitement confié à un sous-traitant doit être régi par un contrat ou acte juridique (Data Processing Agreement) incluant les instructions, la confidentialité, la sécurité, la sous-traitance ultérieure et le droit d'audit.",
+    "audit_criteria": [
+      "Exigence de clauses contractuelles RGPD (DPA) avec tous les prestataires et hébergeurs",
+      "Évaluation préalable de la sécurité des sous-traitants et autorisation des sous-traitants ultérieurs",
+      "Obligation d'assistance en cas de violation de données ou d'exercice des droits"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "Règlement (UE) 2016/679 - Article 28"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 30",
+    "control_title": "Registre des activités de traitement",
+    "domain": "Gouvernance et Accountability",
+    "requirement": "Chaque responsable du traitement tient un registre écrit (y compris sous forme électronique) des activités de traitement effectuées sous sa responsabilité, détaillant les finalités, catégories de données, destinataires, transferts hors UE, durées de conservation et mesures de sécurité.",
+    "audit_criteria": [
+      "Existence et tenue à jour d'un registre des traitements couvrant l'ensemble des activités",
+      "Documentation des flux de données, destinataires et mesures de sécurité associées",
+      "Mise à disposition du registre à l'autorité de contrôle sur demande"
+    ],
+    "default_severity": "MOYEN",
+    "reference_article": "Règlement (UE) 2016/679 - Article 30"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 32",
+    "control_title": "Sécurité du traitement",
+    "domain": "Sécurité Technique et Organisationnelle",
+    "requirement": "Compte tenu de l'état des connaissances, le responsable du traitement et le sous-traitant mettent en œuvre les mesures techniques et organisationnelles appropriées pour garantir un niveau de sécurité adapté au risque : pseudonymisation et chiffrement robustes, authentification forte (MFA), confidentialité, intégrité, disponibilité, résilience, rétablissement rapide et tests réguliers.",
+    "audit_criteria": [
+      "Chiffrement conforme à l'état de l'art au repos et en transit et hachage robuste des mots de passe (interdiction de MD5/SHA-1)",
+      "Contrôle d'accès fort incluant la MFA sur les systèmes traitant des données personnelles",
+      "Sauvegardes testées, gestion des vulnérabilités et audits de sécurité réguliers"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "Règlement (UE) 2016/679 - Article 32"
+  },
+  {
+    "standard": "RGPD",
+    "control_id": "RGPD Art. 33/34",
+    "control_title": "Notification des violations de données à caractère personnel (72h)",
+    "domain": "Gestion des Violations",
+    "requirement": "En cas de violation de données personnelles, le responsable du traitement doit notifier l'autorité de contrôle compétente (ex: CNIL) dans les meilleurs délais et au plus tard 72 heures après en avoir pris connaissance, tenir un registre interne des violations et communiquer la violation aux personnes concernées en cas de risque élevé.",
+    "audit_criteria": [
+      "Procédure formelle de détection, qualification et notification sous 72 heures à l'autorité de contrôle",
+      "Critères et processus de communication rapide aux personnes concernées en cas de risque élevé",
+      "Tenue d'un registre documenté des violations de données personnelles"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "Règlement (UE) 2016/679 - Articles 33 et 34"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST GV.OC-03",
+    "control_title": "Conformité légale, réglementaire et exigences de confidentialité",
+    "domain": "Gouvernance (Govern)",
+    "requirement": "Les exigences légales, réglementaires et contractuelles internationales en matière de cybersécurité et de protection des données (y compris la limitation des durées de conservation, la minimisation et les droits des personnes) doivent être identifiées, documentées, gérées et respectées.",
+    "audit_criteria": [
+      "Identification claire des obligations réglementaires internationales et désignation d'un responsable gouvernance/DPO",
+      "Définition de durées de conservation strictement proportionnées avec mécanismes de purge ou d'anonymisation (pas de rétention excessive type 20 ans)",
+      "Respect de la transparence, du consentement explicite et des droits des personnes concernées"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - GV.OC-03"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST GV.SC-01",
+    "control_title": "Gestion des risques de la chaîne d'approvisionnement et des tiers",
+    "domain": "Gouvernance Tiers (Supply Chain)",
+    "requirement": "Un programme formalisé de gestion des risques cybersécurité liés aux fournisseurs, prestataires cloud et sous-traitants (C-SCRM) doit être établi, incluant des exigences contractuelles de sécurité et de confidentialité (DPA, clauses de sécurité, droit d'audit) et une évaluation périodique des tiers.",
+    "audit_criteria": [
+      "Existence de clauses contractuelles obligatoires de cybersécurité et de protection des données (DPA) avec tous les prestataires cloud et tiers",
+      "Évaluation préalable des risques sécurité avant tout partage ou hébergement externe de données",
+      "Encadrement des transferts internationaux de données via des garanties juridiques et techniques appropriées"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - GV.SC-01 & GV.SC-05"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST PR.AA-03",
+    "control_title": "Gestion des identités, authentification forte (MFA) et contrôle d'accès",
+    "domain": "Protection (Protect)",
+    "requirement": "Les identités des utilisateurs, services et équipements doivent être gérées sur tout leur cycle de vie, les accès doivent appliquer le principe du moindre privilège sans comptes génériques partagés, et l'authentification multifacteur (MFA) résistante au phishing doit être imposée pour les accès distants, cloud et comptes privilégiés.",
+    "audit_criteria": [
+      "Authentification multifacteur (MFA) obligatoire sur VPN, messagerie cloud, applications critiques et comptes administrateurs",
+      "Interdiction des comptes partagés ou génériques non nominatifs et revue périodique des droits d'accès",
+      "Révocation rapide et formalisée des accès lors du départ d'un collaborateur"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - PR.AA-01, PR.AA-03 & PR.AA-05"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST PR.DS-01",
+    "control_title": "Sécurité des données au repos et en transit (Cryptographie)",
+    "domain": "Protection (Protect)",
+    "requirement": "La confidentialité, l'intégrité et la disponibilité des données au repos et en transit doivent être protégées par des contrôles cryptographiques conformes à l'état de l'art (AES-256, TLS 1.2/1.3, hachage robuste Argon2id/bcrypt avec sel, gestion du cycle de vie des clés) avec interdiction stricte des algorithmes obsolètes (MD5, SHA-1, TLS 1.0/1.1, HTTP en clair).",
+    "audit_criteria": [
+      "Chiffrement fort des données sensibles au repos (AES-256) et en transit interne/externe (TLS 1.2/1.3)",
+      "Stockage sécurisé des mots de passe via Argon2id, scrypt ou bcrypt (interdiction formelle de MD5 ou texte en clair)",
+      "Politique documentée de gestion, stockage sécurisé (KMS/HSM) et rotation des clés cryptographiques"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - PR.DS-01 & PR.DS-02"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST PR.AT-01",
+    "control_title": "Sensibilisation et formation continue à la cybersécurité",
+    "domain": "Protection (Protect)",
+    "requirement": "Les collaborateurs et utilisateurs privilégiés doivent recevoir une sensibilisation et une formation régulières adaptées à leurs rôles afin de reconnaître les menaces (phishing, ingénierie sociale) et d'appliquer les politiques de sécurité de l'organisation.",
+    "audit_criteria": [
+      "Programme de sensibilisation cybersécurité à l'intégration et renouvelé annuellement",
+      "Suivi documenté de la participation et exercices pratiques (ex: campagnes anti-phishing)",
+      "Formation spécifique pour les administrateurs système et développeurs"
+    ],
+    "default_severity": "MOYEN",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - PR.AT-01 & PR.AT-02"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST DE.CM-01",
+    "control_title": "Surveillance continue, journalisation et détection des menaces",
+    "domain": "Détection (Detect)",
+    "requirement": "Les réseaux, systèmes, comptes utilisateurs et flux de données doivent faire l'objet d'une journalisation sécurisée et d'une surveillance continue (SIEM/SOC, EDR, gestion des vulnérabilités) afin de détecter rapidement les comportements anormaux et intrusions.",
+    "audit_criteria": [
+      "Centralisation, protection et corrélation des journaux de sécurité (SIEM/SOC)",
+      "Déploiement d'une protection endpoint/EDR à jour et scans réguliers de vulnérabilités",
+      "Processus de traitement des correctifs critiques selon des délais (SLA) maîtrisés"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - DE.CM-01 & DE.AE-02"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST RS.MA-01",
+    "control_title": "Gestion, réponse aux incidents et notification des violations",
+    "domain": "Réponse (Respond)",
+    "requirement": "Un plan formalisé de réponse aux incidents (détection, triage, confinement, éradication, analyse post-incident) doit être maintenu et exécuté avec des rôles clairs, une cellule de crise et une procédure de notification réglementaire (ex: sous 72 heures) et aux parties prenantes impactées.",
+    "audit_criteria": [
+      "Procédure documentée de réponse aux incidents avec cellule de crise et chaîne d'escalade",
+      "Processus formel de notification rapide des violations de données aux autorités compétentes et clients affectés",
+      "Retour d'expérience (REX) documenté et exercices périodiques de gestion de crise"
+    ],
+    "default_severity": "CRITIQUE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - RS.MA-01 & RS.CO-02"
+  },
+  {
+    "standard": "NIST_CSF",
+    "control_id": "NIST RC.RP-01",
+    "control_title": "Continuité, sauvegardes résilientes (3-2-1) et tests de reprise",
+    "domain": "Reprise (Recover)",
+    "requirement": "Les sauvegardes des actifs critiques doivent être protégées (chiffrement, copie hors site et immuable selon la règle 3-2-1), un Plan de Reprise d'Activité (PRA) avec objectifs RTO/RPO doit être formalisé et les procédures de restauration doivent être testées régulièrement.",
+    "audit_criteria": [
+      "Stratégie de sauvegarde résiliente (3-2-1, copie hors site / immuable et chiffrée contre les ransomwares)",
+      "Existence d'un PRA documenté avec objectifs RTO et RPO validés",
+      "Tests de restauration complets réalisés au moins annuellement et documentés"
+    ],
+    "default_severity": "ELEVE",
+    "reference_article": "NIST Cybersecurity Framework 2.0 - RC.RP-01 & PR.DS-11"
+  }
+]

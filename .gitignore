@@ -1,0 +1,27 @@
+# Secrets & Environment Variables (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments & Bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Vector Database (auto-seeded on startup from data/norms/norms_controls.json)
+chroma_db/
+
+# Generated Local Audit Reports & OS Artifacts
+*.xlsx
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
